@@ -1,0 +1,4 @@
+Barang mahal|20000
+Super car|2000
+fadil|0
+Emas|30000
